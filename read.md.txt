@@ -1,0 +1,114 @@
+# Web Vulnerability Assessment Report
+
+This project presents a **Read-Only Web Vulnerability Assessment** conducted on a publicly available test web application.
+
+The goal of the assessment was to identify common web security weaknesses using **passive analysis techniques** without exploiting vulnerabilities or disrupting services.
+
+---
+
+## Target Website
+
+http://testphp.vulnweb.com
+
+This website is intentionally vulnerable and designed for security testing and training purposes.
+
+---
+
+## Assessment Scope
+
+The assessment was limited to **passive security testing** of publicly accessible components.
+
+Allowed Activities:
+
+- Public page inspection
+- HTTP response header analysis
+- Passive vulnerability scanning
+- Network service identification
+
+Excluded Activities:
+
+- Exploitation of vulnerabilities
+- Brute-force attacks
+- Denial-of-Service testing
+- Authentication bypass attempts
+
+---
+
+## Tools Used
+
+| Tool | Purpose |
+|-----|--------|
+| Nmap | Network service discovery |
+| OWASP ZAP (Passive Scan) | Web vulnerability detection |
+| Browser Developer Tools | HTTP header inspection |
+
+---
+
+## Key Findings
+
+The assessment identified several configuration-related security weaknesses.
+
+### High Risk
+
+- Lack of HTTPS Encryption
+
+### Medium Risk
+
+- Missing HTTP Security Headers
+- Absence of Anti-CSRF Tokens
+- Session ID in URL Rewrite
+- Exposure of HTTP Service on Port 80
+
+### Low / Medium Risk
+
+- Server and Technology Information Disclosure
+
+---
+
+## Evidence
+
+Screenshots and tool outputs supporting the findings are included in the **evidence** directory.
+
+Examples include:
+
+- Nmap port scan results
+- OWASP ZAP passive scan alerts
+- HTTP header analysis
+
+---
+
+## Report
+
+The complete vulnerability assessment report can be found here:
+
+**Vulnerability_Assessment_Report.pdf**
+
+---
+
+## Key Recommendations
+
+To improve the security posture of the application:
+
+- Enforce HTTPS across all services
+- Implement secure HTTP security headers
+- Use Anti-CSRF tokens for sensitive requests
+- Remove unnecessary technology disclosures
+- Strengthen input validation mechanisms
+
+---
+
+## Disclaimer
+
+This assessment was conducted using **passive testing techniques only**.
+
+No exploitation or intrusive actions were performed.
+
+All findings are based on observable responses during the assessment period.
+
+---
+
+## Author
+
+Sai Pavan Kumar Modekurty  
+Cybersecurity Student  
+Aspiring Security Analyst
